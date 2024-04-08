@@ -15,7 +15,7 @@ Config.txt is config for my mod. Syntax is `key:value1:value2:valueX..`, etc., b
 Those multiply values, you just write `X:multiplier`. Example: if you write `EnemyHp:2` enemies will have x2 hp.
 
 ### PlayerHasOneHp
-If `True`, then player dies after getting hit, not matter how many hp player has (dodge is really cool now :D)
+If `True`, then player dies after getting hit, no matter how many hp player has (dodge is really cool now :D)
 (ex. `PlayerHasOneHp:True`)
 
 ### IronMode
