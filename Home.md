@@ -27,6 +27,9 @@ If `True`, then you will skip intro cutscene+text when creating new savefile.
 ### PracticeMode
 If `True`, then after you kill the boss, you and boss will respawn.
 
+### DisableHUD
+Self-explanatory
+
 ### StartingItems
 A list of item names, separated by commas. Names are Case Insensitive. Avaible values: `SuperShot,Boost,Dash,Hover,Primodial Crystal,Idol Of Protection,Idol Of Time,Idol Of Spirits,Overcharge,Compass,Village Star,Ancient Astrolabe,Crystal Bullet,Lucky Heart,Enchanted Heart,Enchanted Powers,Advanced Energy,Vengeful Talisman,Wounded Heart,Resotoration Enchancer,Spirit Dash`. For items to the right ("Modules") you can also use position, by putting `x;y`. Examples: `4;5` - spirit dash, `1;1` - Primodial Crystal. Please, keep in mind that spaces matter, don't place spaces without need or you may not get your item.
 ### PlayerStat
