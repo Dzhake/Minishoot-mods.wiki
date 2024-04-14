@@ -5,7 +5,7 @@ Welcome to the Minishoot-mods wiki!
 https://github.com/Dzhake/Minishoot-mods/releases/download/v12321/Assembly-CSharp.dll
 
 ## How to use
-Go to `Steam/steamapps/common/Minishoot' Adventure/Windows/` (or maybe not windows, should work on any platform) `Minishoot_Data/Managed/`,  copy Assembly-CSharp.dll from there somewhere, to have backup (that's VERY important part). Then, put file from latest release there. Then, go a few folders back, to `Minishoot' Adventure/`, and create there folder called `Dzhakes mod` (next to Windows or something). Inside `Dzhakes mod` create file `config.txt`.
+Go to `Steam/steamapps/common/Minishoot' Adventure/Windows/Minishoot_Data/Managed/` (or maybe not windows, should work on any platform),  copy Assembly-CSharp.dll from there somewhere, to have backup (that's VERY important part). Then, put file from latest release there. Then, go a few folders back, to `Minishoot' Adventure/`, and create there folder called `Dzhakes mod` (next to Windows or something). Inside `Dzhakes mod` create file `config.txt`.
 
 ## Config.txt
 Config.txt is config for my mod. Syntax is `key:value1:value2:valueX..`, etc., but in most cases it's just `key:value`.
