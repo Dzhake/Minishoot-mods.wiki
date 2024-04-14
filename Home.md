@@ -2,7 +2,7 @@ Welcome to the Minishoot-mods wiki!
 
 # Dzhakes mod
 ## Latest Release
-https://cdn.discordapp.com/attachments/772136673759985667/1226901668952670298/Assembly-CSharp.dll?ex=66267438&is=6613ff38&hm=bdd854810cef097c3552c43379a3a8b149ac4e9a43da86d68bfdfa4512391d0f&
+https://github.com/Dzhake/Minishoot-mods/releases/download/v12321/Assembly-CSharp.dll
 
 ## How to use
 Go to `Steam/steamapps/common/Minishoot' Adventure/Windows/` (or maybe not windows, should work on any platform) `Minishoot_Data/Managed/`,  copy Assembly-CSharp.dll from there somewhere, to have backup (that's VERY important part). Then, put file from latest release there. Then, go a few folders back, to `Minishoot' Adventure/`, and create there folder called `Dzhakes mod` (next to Windows or something). Inside `Dzhakes mod` create file `config.txt`.
